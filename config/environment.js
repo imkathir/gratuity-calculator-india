@@ -4,7 +4,10 @@ module.exports = function (environment) {
   const ENV = {
     modulePrefix: 'gratuity-calculator',
     environment,
-    rootURL: '/',
+    // Overridable at build time for GitHub Pages sub-path deploys, e.g.:
+    //   EMBER_ROOT_URL=/gratuity-calculator/ npm run build        (project page)
+    //   EMBER_ROOT_URL=/Mysite/gratuity-calculator/ npm run build (inside Mysite)
+    rootURL: process.env.EMBER_ROOT_URL || '/',
     locationType: 'history',
     EmberENV: {
       EXTEND_PROTOTYPES: false,

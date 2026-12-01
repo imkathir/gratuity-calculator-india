@@ -1,5 +1,7 @@
 # India Gratuity Calculator
 
+> **Live:** [imkathir.github.io/gratuity-calculator](https://imkathir.github.io/gratuity-calculator/) · also embedded at [imkathir.github.io/Mysite/gratuity-calculator](https://imkathir.github.io/Mysite/gratuity-calculator/)
+
 A complete, **100% client-only** gratuity calculator for Indian employees — no backend, no
 database, no external API calls. Built with **Ember 7 (Octane/Polaris)** on **Vite + Embroider**,
 using Glimmer components, `@tracked` reactivity and `<template>` `.gjs` single-file components.
