@@ -79,6 +79,18 @@ body {
   font-size: 26px;
   font-weight: 800;
   letter-spacing: -0.5px;
+  line-height: 1.25;
+}
+
+.masthead h1 .h1-year {
+  color: var(--emerald-deep);
+}
+
+.masthead h1 .h1-tail {
+  color: var(--ink-2);
+  font-weight: 700;
+  font-size: 0.72em;
+  letter-spacing: -0.2px;
 }
 
 .tagline {
