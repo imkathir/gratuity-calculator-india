@@ -2,7 +2,7 @@
   "name": "gratuity-calculator",
   "version": "0.0.0",
   "private": true,
-  "description": "Client-only India Gratuity Calculator — 15/26 & 15/30 rules, Section 10(10) tax split, custom/international ratios. Ember 7 + Vite/Embroider, Glimmer components, zero backend.",
+  "description": "Gratuity Calculator India (2026) — 15/26 & 15/30 rules, Section 10(10) tax exemption vs ₹20,00,000 cap, custom ratios. Ember 7 + Vite/Embroider, Glimmer components, client-only.",
   "repository": "",
   "license": "MIT",
   "author": "",

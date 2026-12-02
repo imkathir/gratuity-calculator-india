@@ -8,13 +8,17 @@ import ResultSummaryCard from '../components/result-summary-card.gjs';
 import TenureProjectionTable from '../components/tenure-projection-table.gjs';
 
 <template>
-  {{pageTitle "India Gratuity Calculator"}}
+  {{pageTitle "Gratuity Calculator India (2026) – 15/26 & 15/30 Tax Exemption"}}
 
   <div class="shell">
     <header class="masthead">
       <div class="masthead-row">
         <div>
-          <h1>India Gratuity Calculator</h1>
+          <h1>
+            Gratuity Calculator India
+            <span class="h1-year">(2026)</span>
+            <span class="h1-tail">– 15/26 &amp; 15/30 Tax Exemption</span>
+          </h1>
           <p class="tagline">
             Payment of Gratuity Act, 1972 · Section 10(10) tax treatment · 15/26
             · 15/30 · custom rules
